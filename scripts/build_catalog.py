@@ -2,6 +2,7 @@
 from pathlib import Path
 import json, html, re, textwrap, base64
 import cairosvg
+from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://tripperdeelabs.com'
 E=lambda s:html.escape(str(s),quote=True)
@@ -121,6 +122,9 @@ urls=[]
 for p in sorted(ROOT.rglob('index.html')):
  rel=p.relative_to(ROOT).as_posix()
  if rel.startswith(('drafts/','.git/')) or 'noindex' in p.read_text().lower():continue
- urls.append(BASE+'/'+rel[:-10])
+ url=BASE+'/'+rel[:-10]
+ canonical=BeautifulSoup(p.read_text(),'html.parser').select_one('link[rel=canonical]')
+ if canonical and canonical.get('href') != url:continue
+ urls.append(url)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+u+'</loc></url>\n' for u in urls)+'</urlset>\n')
 print(f'Built catalog and SEO pages, maintenance/preview pages, guides and sitemap ({len(urls)} URLs).')

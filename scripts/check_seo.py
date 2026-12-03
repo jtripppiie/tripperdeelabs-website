@@ -61,7 +61,7 @@ for slug in [*PAGES,'canopy-quest','you-rush-alaska']:
  for node in s.select('.screenshots,.price'):node.decompose()
  words=len(s.main.get_text(' ',strip=True).split());assert 300<=words<=600,(slug,words)
  print(f'{slug}: {words} words, {len(images)} screenshots, 4 matching FAQs')
-# Every public index page is in the sitemap; no draft or noindex previews leak in.
+# Only canonical public index pages belong in the sitemap; aliases and previews stay out.
 for p in ROOT.rglob('index.html'):
  rel=p.relative_to(ROOT).as_posix()
  if rel.startswith(('.git/','drafts/')):continue
@@ -70,7 +70,8 @@ for p in ROOT.rglob('index.html'):
   assert s.select_one('html[lang]') and s.select_one('title') and s.select_one('meta[name=description]'),rel
   assert s.select_one('a.skip-link[href="#main-content"]') and s.select_one('main#main-content[tabindex="-1"]'),rel
   ids=[n['id'] for n in s.select('[id]')];assert len(ids)==len(set(ids)),rel+' duplicate IDs'
- assert (url in urls)==('noindex' not in p.read_text().lower()),rel+' sitemap coverage'
+ canonical=s.select_one('link[rel=canonical]')
+ assert (url in urls)==('noindex' not in p.read_text().lower() and canonical is not None and canonical.get('href')==url),rel+' sitemap coverage'
  for node in s.select('a[href],img[src],link[href],script[src]'):
   raw=node.get('href',node.get('src',''));u=urlsplit(raw)
   if u.scheme or u.netloc:continue
@@ -82,3 +83,13 @@ for p in ROOT.rglob('index.html'):
     dest=BeautifulSoup(target.read_text(),'html.parser')
     assert dest.find(id=unquote(u.fragment)) or dest.find('a',attrs={'name':unquote(u.fragment)}),(rel,raw,'fragment')
 print('PASS: SEO content, image budget, schema, navigation, local links/fragments and sitemap coverage.')
+
+# The legacy policy remains reachable but signals one consistent destination.
+alias=BeautifulSoup((ROOT/'clap-counter/privacy-policy/index.html').read_text(),'html.parser')
+assert alias.select_one('link[rel=canonical]')['href']==BASE+'/clap-counter/privacy/'
+assert alias.select_one('meta[http-equiv=refresh]')['content']=='0;url=/clap-counter/privacy/'
+assert alias.select_one('a[href="/clap-counter/privacy/"]')
+assert BASE+'/clap-counter/privacy-policy/' not in urls
+assert BASE+'/clap-counter/privacy/' in urls
+for directory in ['privacy/index.html', 'privacy/apps/index.html']:
+ assert '/clap-counter/privacy-policy/' not in (ROOT/directory).read_text()

@@ -210,3 +210,7 @@ Development product, privacy and support pages: `/clap-find/`, `/clap-find/priva
 ## Glowglass — November 25, 2026
 
 Product, privacy and support routes: `/glowglass/`, `/glowglass/privacy/`, `/glowglass/support/`. Maintained source: `scripts/glowglass_pages.py`, integrated into the catalog builder. The page describes the 60-puzzle 1.0.2 candidate and planned $0.99 upfront price, clearly marked coming soon. Actual desktop-rendered game captures show the vivid arcade board with chunky jewel art; provenance is in `assets/apps/glowglass/provenance.json`. No store availability, download badge, reviews or physical-device verification is claimed. No binaries or credentials are included.
+
+## Clap Counter privacy canonical consolidation — December 3, 2026
+
+The legacy `/clap-counter/privacy-policy/` address uses an immediate HTML redirect, canonical and fallback link to `/clap-counter/privacy/`. This static GitHub Pages redirect is not an HTTP 301. The policy content at the destination is unchanged. Internal privacy directories use the current policy, and the sitemap generator excludes non-self-canonical aliases. Catalog and SEO checks cover the redirect target, canonical and sitemap exclusion. This corrects the confirmed duplicate-policy configuration; it does not establish which URL Google flagged or guarantee indexing.
