@@ -81,6 +81,8 @@ from bluetooth_racing_pages import build as build_bluetooth_racing
 build_bluetooth_racing(page)
 from tank_wars_pages import build as build_tank_wars
 build_tank_wars(page)
+from water_balloon_pages import build as build_water_balloon
+build_water_balloon(page)
 from tabletop_bingo_pages import build as build_tabletop_bingo
 build_tabletop_bingo(page)
 from tower_breadcrumbs_pages import build as build_tower_breadcrumbs

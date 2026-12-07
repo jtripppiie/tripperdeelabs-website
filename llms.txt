@@ -98,3 +98,5 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Glowglass: Light Puzzles](https://tripperdeelabs.com/glowglass/): 60 offline optical puzzles for Android; not yet released.
 - [Privacy](https://tripperdeelabs.com/glowglass/privacy/)
 - [Support](https://tripperdeelabs.com/glowglass/support/)
+
+- [Water Balloon](https://tripperdeelabs.com/water-balloon/): Family slingshot water-balloon game with 12 courses, local and nearby Bluetooth play. [Privacy](https://tripperdeelabs.com/water-balloon/privacy/) · [Support](https://tripperdeelabs.com/water-balloon/support/).
