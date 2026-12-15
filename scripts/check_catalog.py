@@ -32,6 +32,7 @@ for a in apps:
  if a.get('status')=='maintenance':
   check('offers' not in data,slug+' maintenance purchase offer')
   check('Under maintenance' in s.get_text(),slug+' maintenance label')
+ elif slug=='parked':check('offers' not in data and 'current regional pricing' in s.get_text(),slug+' Play-managed price')
  else:check(data['offers']['price']==a['price'],slug+' price')
  check(data['operatingSystem']==a['os'],slug+' OS')
  if a.get('status')!='maintenance':check(s.select_one(f'a[href="{a["play"]}"]') is not None,slug+' Play link')

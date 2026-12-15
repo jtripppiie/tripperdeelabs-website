@@ -44,8 +44,11 @@ for slug in [*PAGES,'canopy-quest','you-rush-alaska']:
  assert software['@type']=='SoftwareApplication'
  assert not any(k in software for k in ['aggregateRating','review'])
  if slug in apps:
-  assert software['offers']['price']==apps[slug]['price']
-  assert software['offers']['url']==apps[slug]['play']
+  if PAGES[slug].get('price_note'):
+   assert 'offers' not in software and PAGES[slug]['price_note'] in s.get_text()
+  else:
+   assert software['offers']['price']==apps[slug]['price']
+   assert software['offers']['url']==apps[slug]['play']
   assert s.select_one(f'a[href="{apps[slug]["play"]}"] img.play-badge')
  else:
   assert 'offers' not in software and not s.select('.play-badge')

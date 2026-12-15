@@ -178,3 +178,8 @@ add('math-sprint-castle','Math Sprint Castle: math meets an endless runner',
 ('Are math questions shown while I dodge obstacles?','No. Math and running are separate activities. In the preview, the course pauses during the explanation so the player can focus on the question.'),
 ('Can I buy math packs now?','The development build includes earned-coin unlocks and a preview of a future All Access option. It does not currently process real-money payments. Final public availability will be stated here when ready.')],[(1,'Math Sprint Castle development gameplay with a knight and coin trails on a winding bridge'),(2,'A wizard aiming a glowing spell at the runner in Math Sprint Castle'),(3,'Watch computer preview with readable decisions and pause, math and restart controls'),(4,'Computer-mode math explanation while the running course is paused')])
 PAGES['math-sprint-castle']['status']='In development · Not yet on Google Play'
+
+# Parked pricing varies by region and temporary Play promotions.
+PAGES['parked']['price_note']='One-time purchase. Check Google Play for current regional pricing and offers.'
+PAGES['parked']['faq']=[(q, 'No. Parked is a one-time purchase with no subscription or ads. Check Google Play for current regional pricing and offers.' if q=='Is Parked a subscription?' else a) for q,a in PAGES['parked']['faq']]
+PAGES['parked']['sections'].append(('Optional meter reminders in the next update', 'The prepared 0.2.0 update adds an optional reminder at meter expiry or 5 or 10 minutes before. This update is pending Play release. Reminders stay on your device and require notification and alarm permissions. Replacing or clearing your parking spot cancels its reminder. Opening directions keeps your saved pin.'))
