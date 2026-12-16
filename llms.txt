@@ -103,3 +103,5 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Support](https://tripperdeelabs.com/glowglass/support/)
 
 - [Water Balloon](https://tripperdeelabs.com/water-balloon/): Family slingshot water-balloon game with 12 courses, local and nearby Bluetooth play. [Privacy](https://tripperdeelabs.com/water-balloon/privacy/) · [Support](https://tripperdeelabs.com/water-balloon/support/).
+
+- [Tabletop Checkers](https://tripperdeelabs.com/checkers/): Coming-soon Android Bluetooth checkers, solo and pass-and-play. [Privacy](https://tripperdeelabs.com/checkers/privacy/) · [Support](https://tripperdeelabs.com/checkers/support/).

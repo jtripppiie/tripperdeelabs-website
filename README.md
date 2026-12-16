@@ -214,3 +214,7 @@ Product, privacy and support routes: `/glowglass/`, `/glowglass/privacy/`, `/glo
 ## Clap Counter privacy canonical consolidation — December 3, 2026
 
 The legacy `/clap-counter/privacy-policy/` address uses an immediate HTML redirect, canonical and fallback link to `/clap-counter/privacy/`. This static GitHub Pages redirect is not an HTTP 301. The policy content at the destination is unchanged. Internal privacy directories use the current policy, and the sitemap generator excludes non-self-canonical aliases. Catalog and SEO checks cover the redirect target, canonical and sitemap exclusion. This corrects the confirmed duplicate-policy configuration; it does not establish which URL Google flagged or guarantee indexing.
+
+## Tabletop Checkers — December 16, 2026
+
+Product/privacy/support routes at `/checkers/`, `/checkers/privacy/`, `/checkers/support/`. Maintained prose is `data/checkers-pages.json`, renderer `scripts/checkers_pages.py`, called by the catalog builder. Real 0.1.0 TEST emulator captures with provenance are in `assets/apps/checkers/`. Coming soon, everyone including children, planned free play and US$0.49 Remove Ads; no store/download offer or release claim. Owner authorized website publication; this does not authorize a Play release or live ad activation.

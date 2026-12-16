@@ -105,6 +105,8 @@ from readydocs_pages import build as build_readydocs
 build_readydocs()
 from glowglass_pages import build as build_glowglass
 build_glowglass(page)
+from checkers_pages import build as build_checkers
+build_checkers(page)
 # Preserve existing policy/support text, adding any missing canonical URLs.
 for p in ROOT.rglob('*.html'):
  if '.git' in p.parts:continue

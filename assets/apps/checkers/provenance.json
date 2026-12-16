@@ -1,0 +1,20 @@
+[
+  {
+    "file": "game.webp",
+    "source": "Tabletop Checkers 0.1.0/code1 Android API35 emulator capture 04-legal-moves.png",
+    "source_sha256": "975eef593e1c2364af0ad6fa96a46d457cf1c3227d5ec91eaaffbb3acafd5730",
+    "processing": "RGB conversion and WebP compression; no mockup or AI artwork"
+  },
+  {
+    "file": "result.webp",
+    "source": "Tabletop Checkers 0.1.0/code1 Android API35 emulator capture 06-result.png",
+    "source_sha256": "f4c040049d51c8a2eed3f6b5040d048b8f7309f3f30193bb684731a5e6fcf0df",
+    "processing": "RGB conversion and WebP compression; no mockup or AI artwork"
+  },
+  {
+    "file": "bluetooth.webp",
+    "source": "Tabletop Checkers 0.1.0/code1 Android API35 emulator capture 10-bluetooth.png",
+    "source_sha256": "ada61ba260734d06c6840b7272c652544dd2b20be7d728e2f850b18fa43cdfe7",
+    "processing": "RGB conversion and WebP compression; no mockup or AI artwork"
+  }
+]
