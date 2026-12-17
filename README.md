@@ -218,3 +218,9 @@ The legacy `/clap-counter/privacy-policy/` address uses an immediate HTML redire
 ## Tabletop Checkers — December 16, 2026
 
 Product/privacy/support routes at `/checkers/`, `/checkers/privacy/`, `/checkers/support/`. Maintained prose is `data/checkers-pages.json`, renderer `scripts/checkers_pages.py`, called by the catalog builder. Real 0.1.0 TEST emulator captures with provenance are in `assets/apps/checkers/`. Coming soon, everyone including children, planned free play and US$0.49 Remove Ads; no store/download offer or release claim. Owner authorized website publication; this does not authorize a Play release or live ad activation.
+
+## Fleet Battles — December 16, 2026
+
+Owner-authorized product/privacy/support publication at `/fleet-battles/`, `/fleet-battles/privacy/` and `/fleet-battles/support/`. Native Android0.1.0 TEST preview, intended package com.tripperdeelabs.fleetbattles; no public Play listing or download badge. Classic/Quick hidden fleets, three solo rivals and Bluetooth. Owner approved everyone including children, planned free/ads and US$0.49 once remove_ads. SDKs included but ads/checkout inactive. Physical radio and live commerce acceptance pending.
+
+Maintained prose: `data/fleet-pages.json`; scoped renderer `scripts/fleet_pages.py` uses `page_template.py` and is integrated into the catalog generator. Real Android emulator captures and provenance in `assets/apps/fleet-battles/`. Run `python3 scripts/fleet_pages.py` for an isolated page/directory update. Original app source `/home/jt/projects/android-fleet-battles`. Do not publish APKs, account credentials or claim Play availability.

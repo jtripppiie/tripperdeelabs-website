@@ -1,0 +1,37 @@
+[
+  {
+    "file": "placement.webp",
+    "source": "/home/jt/projects/android-fleet-battles/docs/validation/0.1.0/phone/07-placement.png",
+    "sha256": "3e338de8ed6bd22b80973f84ba43d7867a0245eeb2523a3ddc8a184e01cd33f8",
+    "capture": "Native Android API35 emulator, actual .test app0.1.0/code1; genuine touch play; no injected board or AI imagery",
+    "processing": "RGB WebP conversion, no gameplay pixel fabrication"
+  },
+  {
+    "file": "game.webp",
+    "source": "/home/jt/projects/android-fleet-battles/docs/validation/0.1.0/phone/09-aim.png",
+    "sha256": "3bbc7b0c07563e32076c7a5dd60ff2d7d78590442aa8dc9d7d326c6831d2c8e4",
+    "capture": "Native Android API35 emulator, actual .test app0.1.0/code1; genuine touch play; no injected board or AI imagery",
+    "processing": "RGB WebP conversion, no gameplay pixel fabrication"
+  },
+  {
+    "file": "bluetooth.webp",
+    "source": "/home/jt/projects/android-fleet-battles/docs/validation/0.1.0/phone/05-bluetooth.png",
+    "sha256": "9a94fa268f0134a87b933164079de4a140d86fea213237806bbeb459ec33d5f3",
+    "capture": "Native Android API35 emulator, actual .test app0.1.0/code1; genuine touch play; no injected board or AI imagery",
+    "processing": "RGB WebP conversion, no gameplay pixel fabrication"
+  },
+  {
+    "file": "result.webp",
+    "source": "/home/jt/projects/android-fleet-battles/docs/validation/0.1.0/phone/11-result.png",
+    "sha256": "a9fea98309b3679f203c4b8ca065b2ec038741e69bae8de89328d77439bf0a36",
+    "capture": "Native Android API35 emulator, actual .test app0.1.0/code1; genuine touch play; no injected board or AI imagery",
+    "processing": "RGB WebP conversion, no gameplay pixel fabrication"
+  },
+  {
+    "file": "icon.webp",
+    "source": "/home/jt/projects/android-fleet-battles/docs/validation/0.1.0/phone/icon-512.png",
+    "sha256": "153b4246ae2412e38c5dd9db27db5fe776c7e708eb25dc53f85dd12f4bfbb582",
+    "capture": "Native Android API35 emulator, actual .test app0.1.0/code1; genuine touch play; no injected board or AI imagery",
+    "processing": "RGB WebP conversion, no gameplay pixel fabrication"
+  }
+]
