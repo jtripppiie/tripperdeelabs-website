@@ -109,3 +109,5 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Fleet Battles](https://tripperdeelabs.com/fleet-battles/): Coming-soon Android naval game with hidden fleets, Bluetooth and three solo rivals. [Privacy](https://tripperdeelabs.com/fleet-battles/privacy/) · [Support](https://tripperdeelabs.com/fleet-battles/support/).
 
 - [Bluetooth Pool](https://tripperdeelabs.com/bluetooth-pool/): Coming-soon Android eight-ball game with Bluetooth, practice and three computer rivals. [Privacy](https://tripperdeelabs.com/bluetooth-pool/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-pool/support/).
+
+- [Bluetooth Chess](https://tripperdeelabs.com/bluetooth-chess/): Coming-soon Android chess game with Bluetooth, pass & play and three computer levels. [Privacy](https://tripperdeelabs.com/bluetooth-chess/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-chess/support/).

@@ -137,3 +137,6 @@ print(f'Built catalog and SEO pages, maintenance/preview pages, guides and sitem
 
 from pool_pages import build as build_pool
 build_pool(page)
+
+from chess_pages import build as build_chess
+build_chess(page)
