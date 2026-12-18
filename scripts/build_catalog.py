@@ -134,3 +134,6 @@ for p in sorted(ROOT.rglob('index.html')):
  urls.append(url)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+u+'</loc></url>\n' for u in urls)+'</urlset>\n')
 print(f'Built catalog and SEO pages, maintenance/preview pages, guides and sitemap ({len(urls)} URLs).')
+
+from pool_pages import build as build_pool
+build_pool(page)

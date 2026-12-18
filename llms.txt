@@ -107,3 +107,5 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Tabletop Checkers](https://tripperdeelabs.com/checkers/): Coming-soon Android Bluetooth checkers, solo and pass-and-play. [Privacy](https://tripperdeelabs.com/checkers/privacy/) · [Support](https://tripperdeelabs.com/checkers/support/).
 
 - [Fleet Battles](https://tripperdeelabs.com/fleet-battles/): Coming-soon Android naval game with hidden fleets, Bluetooth and three solo rivals. [Privacy](https://tripperdeelabs.com/fleet-battles/privacy/) · [Support](https://tripperdeelabs.com/fleet-battles/support/).
+
+- [Bluetooth Pool](https://tripperdeelabs.com/bluetooth-pool/): Coming-soon Android eight-ball game with Bluetooth, practice and three computer rivals. [Privacy](https://tripperdeelabs.com/bluetooth-pool/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-pool/support/).
