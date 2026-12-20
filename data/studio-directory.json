@@ -313,5 +313,13 @@
     "description": "Four in a row, on one phone or over Bluetooth.",
     "status": "Coming soon",
     "icon": "/assets/apps/fourlink/studio-icon.png"
+  },
+  {
+    "slug": "pocket-putt",
+    "name": "Pocket Putt",
+    "category": "games",
+    "description": "18 tabletop mini golf holes. Bluetooth, pass-and-play and solo.",
+    "icon": "/assets/apps/pocket-putt/icon.png",
+    "status": "Coming soon"
   }
 ]

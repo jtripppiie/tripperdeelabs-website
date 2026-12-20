@@ -111,3 +111,5 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Bluetooth Pool](https://tripperdeelabs.com/bluetooth-pool/): Coming-soon Android eight-ball game with Bluetooth, practice and three computer rivals. [Privacy](https://tripperdeelabs.com/bluetooth-pool/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-pool/support/).
 
 - [Bluetooth Chess](https://tripperdeelabs.com/bluetooth-chess/): Coming-soon Android chess game with Bluetooth, pass & play and three computer levels. [Privacy](https://tripperdeelabs.com/bluetooth-chess/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-chess/support/).
+
+- [Pocket Putt](https://tripperdeelabs.com/pocket-putt/): Coming-soon Android mini golf with 18 holes, offline Bluetooth, pass-and-play and solo. [Privacy](https://tripperdeelabs.com/pocket-putt/privacy/) · [Support](https://tripperdeelabs.com/pocket-putt/support/).

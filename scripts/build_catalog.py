@@ -111,6 +111,8 @@ from fleet_pages import build as build_fleet
 build_fleet(page)
 from fourlink_pages import build as build_fourlink
 build_fourlink(page)
+from pocket_putt_pages import build as build_pocket_putt
+build_pocket_putt(page)
 # Preserve existing policy/support text, adding any missing canonical URLs.
 for p in ROOT.rglob('*.html'):
  if '.git' in p.parts:continue

@@ -237,3 +237,9 @@ Search and categories run entirely in the browser. All 40 links remain in the HT
 Validation: 32 browser layouts across 320/390/768/1440px; category/search/no-results/reset/Show all/legacy-fragment/no-JavaScript checks; 44 landing pages at 320px with no horizontal overflow or axe WCAG A/AA violations; catalog and SEO checkers passed. Main text on 127 existing product/support/policy pages was compared against the publication base and preserved. Actual desktop/mobile renderings were inspected. Automated checks do not replace assistive-technology user testing. App binaries, monetization and Play listings were not changed.
 
 Prepared in the separate `website/studio-refresh-2026-12-19` worktree to preserve unrelated unpublished drafts in the original checkout. Review evidence is retained locally at `/home/jt/projects/tripperdeelabs-website-redesign-review/` and is not deployed.
+
+## Pocket Putt — December 20, 2026
+
+Owner-authorized publication of `/pocket-putt/`, `/pocket-putt/privacy/` and `/pocket-putt/support/`. Maintained copy `data/pocket-putt-pages.json`, scoped renderer `scripts/pocket_putt_pages.py`, integrated into the catalog build. Run that renderer then `scripts/studio_pages.py` to refresh these pages and the homepage directory. Source artwork/provenance in `assets/apps/pocket-putt/`; original AI promotional illustrations are explicitly labeled, not screenshots. No app binaries or credentials published.
+
+Coming soon, 18-hole mini golf with offline Bluetooth, solo and pass-and-play. Everyone including children, planned free with completed-round interstitials and one-time Remove Ads. Actual ads/purchases are still being configured; no Play link or production-release claim. Policy copy matches the bundled0.2.0 app policy and describes local saves, Bluetooth, family ad settings and Play billing. Website authorization does not authorize Play submission or account setup.
