@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "parked",
+    "name": "Parked",
+    "category": "apps",
+    "description": "Save your parking spot. Find it when you need it.",
+    "status": "",
+    "icon": "/assets/apps/parked/icon.webp"
+  },
+  {
+    "slug": "local-lore",
+    "name": "Local Lore",
+    "category": "apps",
+    "description": "The stories and landmarks around you, on a map.",
+    "status": "",
+    "icon": "/assets/apps/local-lore/icon.webp"
+  },
+  {
+    "slug": "salmon-tracker",
+    "name": "Salmon Tracker",
+    "category": "apps",
+    "description": "Daily salmon counts from Kenai Peninsula rivers.",
+    "status": "",
+    "icon": "/assets/apps/salmon-tracker/icon.webp"
+  },
+  {
+    "slug": "private-eyes",
+    "name": "Private Eyes",
+    "category": "apps",
+    "description": "Keep selected photos and files in an offline vault.",
+    "status": "",
+    "icon": "/assets/apps/private-eyes/icon.webp"
+  },
+  {
+    "slug": "boss-button",
+    "name": "Boss Button",
+    "category": "apps",
+    "description": "A floating button for a quick screen cover.",
+    "status": "",
+    "icon": "/assets/apps/boss-button/icon.png"
+  },
+  {
+    "slug": "mock-location",
+    "name": "Mock Location",
+    "category": "apps",
+    "description": "Saved coordinates and movement presets for app testing.",
+    "status": "",
+    "icon": "/assets/apps/mock-location/icon.png"
+  },
+  {
+    "slug": "tank-wars",
+    "name": "Tank Wars",
+    "category": "games",
+    "description": "Pick your angle. Fire. Reshape the battlefield.",
+    "status": "",
+    "icon": "/assets/apps/tank-wars/studio-icon.png"
+  },
+  {
+    "slug": "roboball",
+    "name": "RoboBall",
+    "category": "games",
+    "description": "Aim for moving hoops and chase a better score.",
+    "status": "",
+    "icon": "/assets/apps/roboball/icon.webp"
+  },
+  {
+    "slug": "moto-thrash",
+    "name": "Moto Thrash",
+    "category": "games",
+    "description": "Race, jump and build your own dirt tracks.",
+    "status": "",
+    "icon": "/assets/apps/moto-thrash/icon.webp"
+  },
+  {
+    "slug": "captain-quack",
+    "name": "Captain Quack",
+    "category": "games",
+    "description": "A duck, a spaceship and a lot of incoming trouble.",
+    "status": "",
+    "icon": "/assets/apps/captain-quack/icon.webp"
+  },
+  {
+    "slug": "canopy-quest",
+    "name": "Canopy Quest",
+    "category": "games",
+    "description": "Vines, relics and a jungle full of hidden routes.",
+    "status": "Under maintenance",
+    "icon": "/assets/apps/canopy-quest/icon.png"
+  },
+  {
+    "slug": "alaska-gold-run",
+    "name": "Alaska Gold Run",
+    "category": "games",
+    "description": "Run, jump and slide through snowy Alaska trails.",
+    "status": "Changes in review",
+    "icon": "/assets/apps/alaska-gold-run/icon.webp"
+  },
+  {
+    "slug": "summit-line",
+    "name": "Summit Line",
+    "category": "watches",
+    "description": "Mountain scenery and the numbers you check most.",
+    "status": "",
+    "icon": "/assets/apps/summit-line/icon.webp"
+  },
+  {
+    "slug": "launch-vector",
+    "name": "Launch Vector",
+    "category": "watches",
+    "description": "A rocket launch countdown on your wrist.",
+    "status": "",
+    "icon": "/assets/apps/launch-vector/icon.webp"
+  },
+  {
+    "slug": "kenai-fishing-report",
+    "name": "Kenai Fishing Report",
+    "category": "watches",
+    "description": "Fish counts, river readings and tides at a glance.",
+    "status": "",
+    "icon": "/assets/apps/kenai-fishing-report/icon.webp"
+  },
+  {
+    "slug": "amelia-navigator",
+    "name": "Amelia Navigator",
+    "category": "watches",
+    "description": "An aviation dial with an hourly aircraft animation.",
+    "status": "",
+    "icon": "/assets/apps/amelia-navigator/icon.webp"
+  },
+  {
+    "slug": "dive-watch",
+    "name": "Dive Watch",
+    "category": "watches",
+    "description": "An analog dial with steel, night and lume themes.",
+    "status": "",
+    "icon": "/assets/apps/dive-watch/icon.webp"
+  },
+  {
+    "slug": "kenai-report-data",
+    "name": "Kenai Report Data",
+    "category": "watches",
+    "description": "The watch companion for fishing reports and tides.",
+    "status": "",
+    "icon": "/assets/apps/kenai-report-data/icon.png"
+  },
+  {
+    "slug": "water-balloon",
+    "name": "Water Balloon",
+    "category": "games",
+    "description": "A water-balloon game for Android.",
+    "status": ""
+  },
+  {
+    "slug": "glowglass",
+    "name": "Glowglass: Light Puzzles",
+    "category": "games",
+    "description": "Move glass and mirrors to solve light puzzles.",
+    "status": "Coming soon"
+  },
+  {
+    "slug": "readydocs",
+    "name": "ReadyDocs",
+    "category": "apps",
+    "description": "Selected documents and an emergency card on your lock screen.",
+    "status": "In development",
+    "icon": "/assets/apps/readydocs/icon.webp"
+  },
+  {
+    "slug": "tabletop-bingo",
+    "name": "Tabletop Bingo",
+    "category": "games",
+    "description": "Big numbers and a familiar tabletop bingo board.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/tabletop-bingo/studio-icon.png"
+  },
+  {
+    "slug": "bluetooth-racing",
+    "name": "Bluetooth Drag Racing",
+    "category": "games",
+    "description": "Build your garage and race a friend nearby.",
+    "status": "",
+    "icon": "/assets/apps/bluetooth-racing/studio-icon.png"
+  },
+  {
+    "slug": "neon-air-hockey",
+    "name": "Neon Air Hockey",
+    "category": "games",
+    "description": "A neon rink for you, a friend or the computer.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/neon-air-hockey/icon.webp"
+  },
+  {
+    "slug": "origins",
+    "name": "Origins: Chain Reaction",
+    "category": "games",
+    "description": "Place blocks, clear lines and set off chain reactions.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/origins/icon.png"
+  },
+  {
+    "slug": "untangle-trails",
+    "name": "Untangle Trails",
+    "category": "games",
+    "description": "Move the pegs. Uncross the cords.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/untangle-trails/icon.png"
+  },
+  {
+    "slug": "math-sprint-castle",
+    "name": "Math Sprint Castle",
+    "category": "games",
+    "description": "A castle runner where math earns more play time.",
+    "status": "In development",
+    "icon": "/assets/apps/math-sprint-castle/icon.webp"
+  },
+  {
+    "slug": "stick-sprint",
+    "name": "Stick Sprint",
+    "category": "games",
+    "description": "A stick-figure runner with plenty of comic mishaps.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/stick-sprint/icon.webp"
+  },
+  {
+    "slug": "wonder-cascade",
+    "name": "Wonder Cascade",
+    "category": "games",
+    "description": "Match gems and plan a few moves ahead.",
+    "status": "In development",
+    "icon": "/assets/apps/wonder-cascade/icon.webp"
+  },
+  {
+    "slug": "moments",
+    "name": "Moments",
+    "category": "watches",
+    "description": "Your photos, the time and your watch data.",
+    "status": "In development"
+  },
+  {
+    "slug": "you-rush-alaska",
+    "name": "You Rush Alaska",
+    "category": "games",
+    "description": "An Alaska game project in development.",
+    "status": "Coming soon"
+  },
+  {
+    "slug": "tower-breadcrumbs",
+    "name": "Tower Breadcrumbs",
+    "category": "apps",
+    "description": "Save GPS trails and keep track of reception points.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/tower-breadcrumbs/icon.png"
+  },
+  {
+    "slug": "clap-counter",
+    "name": "Clap Counter",
+    "category": "apps",
+    "description": "Count claps, see the sound graph and save a session.",
+    "status": "",
+    "icon": "/assets/apps/clap-counter/icon.webp"
+  },
+  {
+    "slug": "clap-find",
+    "name": "ClapFind",
+    "category": "apps",
+    "description": "Clap to help find your phone nearby.",
+    "status": "In development"
+  },
+  {
+    "slug": "just-remind-me",
+    "name": "Just Remind Me",
+    "category": "apps",
+    "description": "Voice reminders with Clock and Calendar shortcuts.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/just-remind-me/icon.png"
+  },
+  {
+    "slug": "checkers",
+    "name": "Tabletop Checkers",
+    "category": "games",
+    "description": "A wooden board, local play and Bluetooth matches.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/checkers/studio-icon.png"
+  },
+  {
+    "slug": "fleet-battles",
+    "name": "Fleet Battles",
+    "category": "games",
+    "description": "Hide your fleet. Work out where theirs is.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/fleet-battles/icon.webp"
+  },
+  {
+    "slug": "bluetooth-pool",
+    "name": "Bluetooth Pool",
+    "category": "games",
+    "description": "Eight-ball on green felt, solo or with a friend.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-pool/icon.png"
+  },
+  {
+    "slug": "bluetooth-chess",
+    "name": "Bluetooth Chess",
+    "category": "games",
+    "description": "Chess on one phone or across two nearby phones.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-chess/studio-icon.png"
+  },
+  {
+    "slug": "fourlink",
+    "name": "Fourlink",
+    "category": "games",
+    "description": "Four in a row, on one phone or over Bluetooth.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/fourlink/studio-icon.png"
+  }
+]

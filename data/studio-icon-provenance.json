@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "tank-wars",
+    "source": "/home/jt/projects/android-tank-wars/play-store/releases/0.7.0-vc13/graphics/icon-512.png",
+    "destination": "/assets/apps/tank-wars/studio-icon.png",
+    "sha256": "8473a8daad94fa6294318a7eb26d53ea64bad6e6509e7186c3f212b9ee548a2d"
+  },
+  {
+    "slug": "tabletop-bingo",
+    "source": "/home/jt/projects/android-bingo/play-store/releases/0.9.0-vc10/graphics/icon-512.png",
+    "destination": "/assets/apps/tabletop-bingo/studio-icon.png",
+    "sha256": "5460bae9f1620fbb0e75ad420090fac629a02725ce74636b1f5d08972ee7b64e"
+  },
+  {
+    "slug": "bluetooth-racing",
+    "source": "/home/jt/projects/android-bluetooth-racing/play-store/releases/0.22.0-vc41/listing/en-US/icon-512.png",
+    "destination": "/assets/apps/bluetooth-racing/studio-icon.png",
+    "sha256": "6b9691dec01536adeaa24f61003290832cd32100fe7b8e1b5609b7d6e57febbe"
+  },
+  {
+    "slug": "checkers",
+    "source": "/home/jt/projects/android-checkers/play-store/releases/0.2.0-vc2/listing/en-US/icon-512.png",
+    "destination": "/assets/apps/checkers/studio-icon.png",
+    "sha256": "219319adb772bc2487b06f6d047854f022394d33d20f424a37f8d42c2b1c0b69"
+  },
+  {
+    "slug": "bluetooth-chess",
+    "source": "/home/jt/projects/android-bluetooth-chess/production_assets/launcher-512.png",
+    "destination": "/assets/apps/bluetooth-chess/studio-icon.png",
+    "sha256": "35b56865770c670b6c2964e10c0be79832c616fe3e31cfcdc79f5d37b0a85386"
+  },
+  {
+    "slug": "fourlink",
+    "source": "/home/jt/projects/anroid-connect-four/play-store/releases/0.3.0-vc4/graphics/icon-512.png",
+    "destination": "/assets/apps/fourlink/studio-icon.png",
+    "sha256": "e26836cd02584a4285c743ca00dc32fbb27d75e8d7beb2217f736b27ab2ead13"
+  }
+]

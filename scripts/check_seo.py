@@ -10,7 +10,9 @@ apps={a['slug']:a for a in json.loads((ROOT/'data/apps.json').read_text())}
 urls={n.text for n in ET.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 home=BeautifulSoup((ROOT/'index.html').read_text(),'html.parser')
 assert home.select_one('a[href="mailto:tripperdeelabs@gmail.com"]')
-assert "Android Apps, Offline Games" in home.h1.get_text(" ",strip=True)
+assert len(home.select("h1")) == 1 and home.h1.get_text(" ",strip=True)
+assert "Android" in home.title.get_text() and "Games" in home.title.get_text()
+assert "Android" in home.select_one("meta[name=description]")["content"]
 assert home.select_one('a[href="/wear-os/"]')
 assert BASE+"/wear-os/" in urls and BASE+"/garmin/" not in urls
 robot=RobotFileParser();robot.parse((ROOT/'robots.txt').read_text().splitlines())
