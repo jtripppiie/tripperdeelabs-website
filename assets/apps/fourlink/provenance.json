@@ -1,0 +1,11 @@
+{
+  "source": "Fourlink 0.2.0 native emulator screenshots; no mockups or AI art",
+  "source_directory": "/home/jt/projects/anroid-connect-four/docs/validation/0.2.0/phone",
+  "files": {
+    "home.png": "834aa756025a7f6f82be3e8a40e831efce5519bdcabf687154e71b89b1d7fd42",
+    "game.png": "6afd831df686a35e609e99b08159ef81c31a50fd738b18a4158e562282fc440e",
+    "result.png": "951cd8c41761e3da104256171c48caffee336a721b609a5a8137a56b874a1a76"
+  },
+  "publication": "Local only, not deployed",
+  "apk_sha256": "113cfaf1431750467e40469893ad3ee1c585549d100bd7b2b180ea35a1da2b39"
+}

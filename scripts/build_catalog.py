@@ -109,6 +109,8 @@ from checkers_pages import build as build_checkers
 build_checkers(page)
 from fleet_pages import build as build_fleet
 build_fleet(page)
+from fourlink_pages import build as build_fourlink
+build_fourlink(page)
 # Preserve existing policy/support text, adding any missing canonical URLs.
 for p in ROOT.rglob('*.html'):
  if '.git' in p.parts:continue
