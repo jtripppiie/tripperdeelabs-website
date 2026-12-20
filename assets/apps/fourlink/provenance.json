@@ -1,11 +1,11 @@
 {
-  "source": "Fourlink 0.2.0 native emulator screenshots; no mockups or AI art",
-  "source_directory": "/home/jt/projects/anroid-connect-four/docs/validation/0.2.0/phone",
+  "source": "Fourlink0.3.0 native Android API35 emulator screenshots, final game UI; no mockups or AI art",
+  "source_directory": "/home/jt/projects/anroid-connect-four/docs/validation/0.3.0/storephone",
   "files": {
-    "home.png": "834aa756025a7f6f82be3e8a40e831efce5519bdcabf687154e71b89b1d7fd42",
-    "game.png": "6afd831df686a35e609e99b08159ef81c31a50fd738b18a4158e562282fc440e",
-    "result.png": "951cd8c41761e3da104256171c48caffee336a721b609a5a8137a56b874a1a76"
+    "game.png": "a8ceb55af08597249821c1218ddbed38a1ce5a3e7746d5fec3cb7c7aedc8f297",
+    "home.png": "2c45ea6ac7c0daf5717bd19b1678acc61b7246c5d072e0cd5cb409e0bd9205e9",
+    "result.png": "886e025ee50a998bf157140168ae2f20c23c2a906ba4bfd7865090259a6c2491"
   },
-  "publication": "Local only, not deployed",
-  "apk_sha256": "113cfaf1431750467e40469893ad3ee1c585549d100bd7b2b180ea35a1da2b39"
+  "publication": "Published with Fourlink product/privacy/support pages December19,2026",
+  "capture_test_apk_sha256": "b518fd0a42f377584fed89f2306975ef36d4ac7946a8ba35ab181d70aa107746"
 }
