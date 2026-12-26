@@ -247,3 +247,7 @@ Coming soon, 18-hole mini golf with offline Bluetooth, solo and pass-and-play. E
 ## Private Files privacy — December 25, 2026
 
 `/private-files/privacy/` is the dedicated policy for `com.tripperdeelabs.privatefiles`, configured 0.1.1/code2. Its maintained standalone source is `private-files/privacy/index.html`, imported from the app's current `web-copy/privacy.html`. Catalog generation preserves the policy and discovers its canonical route for the sitemap. The policy describes local encrypted files, original/export boundaries, unrecoverable loss, Google Play Billing and SDK processing, and the ten-file free limit. No product-page publication, availability claim, app binary, licensing key, website analytics, or Play Console change is included.
+
+## Bluetooth Reversi privacy — December 25, 2026
+
+`/bluetooth-reversi/privacy/` is the dedicated policy for `com.tripperdeelabs.bluetoothreversi`, setup 0.1.0/code1. Its maintained standalone source is `bluetooth-reversi/privacy/index.html`, imported from the app's `web-copy/privacy.html`. Catalog generation preserves the page and discovers its canonical route for the sitemap. The policy describes local game storage, companion Bluetooth pairing, disabled setup commerce, planned child-directed ads/purchases, SDK processing and support. This publication adds only the policy and its sitemap entry; Reversi product/support pages remain unpublished, and no app binary or Play/AdMob setting is changed.
