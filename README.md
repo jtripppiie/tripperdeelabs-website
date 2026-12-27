@@ -251,3 +251,9 @@ Coming soon, 18-hole mini golf with offline Bluetooth, solo and pass-and-play. E
 ## Bluetooth Reversi privacy — December 25, 2026
 
 `/bluetooth-reversi/privacy/` is the dedicated policy for `com.tripperdeelabs.bluetoothreversi`, setup 0.1.0/code1. Its maintained standalone source is `bluetooth-reversi/privacy/index.html`, imported from the app's `web-copy/privacy.html`. Catalog generation preserves the page and discovers its canonical route for the sitemap. The policy describes local game storage, companion Bluetooth pairing, disabled setup commerce, planned child-directed ads/purchases, SDK processing and support. This publication adds only the policy and its sitemap entry; Reversi product/support pages remain unpublished, and no app binary or Play/AdMob setting is changed.
+
+## GeoScroll privacy — December 26, 2026
+
+`/geoscroll/privacy/` is the dedicated policy for `com.tripperdeelabs.geoscroll`, 0.7.0/code23. Its maintained standalone source is `geoscroll/privacy/index.html`, prepared from the app handoff's policy using the current studio layout. Catalog generation preserves this page and discovers its canonical route for the sitemap. The policy describes local learning records, parent controls, offline text-to-speech, optional external sharing/support, disabled checkout, and retention/deletion. The app privacy directory links to it. This page has no analytics loader. Product/support drafts and app binaries are not published by this change.
+
+Owner workflow correction: required app privacy pages are created or updated, published on this existing site, and verified during new-app builds and Play Store preparation. Preserve explicit task restrictions and unrelated website drafts. This standing instruction does not authorize Play uploads or production releases.
