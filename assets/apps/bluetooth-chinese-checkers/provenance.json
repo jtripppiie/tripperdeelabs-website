@@ -1,0 +1,24 @@
+{
+  "package": "com.tripperdeelabs.bluetoothchinesecheckers",
+  "version": "0.1.0/code1",
+  "screenshots": [
+    {
+      "file": "phone-game.png",
+      "source": "phone-02-game.png",
+      "apk_sha256": "34ff2e69ebeeb475d3cb03e23168a2d7598109c1ff1819c64c2ff5bcf2e64789",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "b0bb9f13ef46d86d3511daca1cd2611cd952f43dbb503430c6a76d3d538fd00d",
+      "scaled": false
+    },
+    {
+      "file": "tablet-game.png",
+      "source": "tablet-7-game.png",
+      "apk_sha256": "34ff2e69ebeeb475d3cb03e23168a2d7598109c1ff1819c64c2ff5bcf2e64789",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "99fbd144cce9cf43d4ffee0f90f435708752b4c6beff9bc80ba67c7c05089b3d",
+      "scaled": false
+    }
+  ],
+  "artwork": "Original AI-generated app icon and promotional feature illustration; not screenshots. Maintained originals in android-tabletop-classics/apps/chinese-checkers/art.",
+  "status": "Coming soon; no public Play offer; physical Bluetooth and Play commerce acceptance pending."
+}

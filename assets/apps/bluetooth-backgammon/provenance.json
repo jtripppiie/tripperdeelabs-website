@@ -1,0 +1,24 @@
+{
+  "package": "com.tripperdeelabs.bluetoothbackgammon",
+  "version": "0.1.0/code1",
+  "screenshots": [
+    {
+      "file": "phone-game.png",
+      "source": "phone-02-game.png",
+      "apk_sha256": "09e2ac5d469da9eef19855bd1bf6b02e15eaa53ee907201ea924b87070cdf0f6",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "e0c859db766380ef2b673be40933a36aac66f7784d274193ae8391986ea6e4c8",
+      "scaled": false
+    },
+    {
+      "file": "tablet-game.png",
+      "source": "tablet-7-game.png",
+      "apk_sha256": "09e2ac5d469da9eef19855bd1bf6b02e15eaa53ee907201ea924b87070cdf0f6",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "ad98f778c0db7ec24e417bd419c343621face12c419431aaeeccf39cd57c02c5",
+      "scaled": false
+    }
+  ],
+  "artwork": "Original AI-generated app icon and promotional feature illustration; not screenshots. Maintained originals in android-tabletop-classics/apps/backgammon/art.",
+  "status": "Coming soon; no public Play offer; physical Bluetooth and Play commerce acceptance pending."
+}

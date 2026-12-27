@@ -321,5 +321,45 @@
     "description": "18 tabletop mini golf holes. Bluetooth, pass-and-play and solo.",
     "icon": "/assets/apps/pocket-putt/icon.png",
     "status": "Coming soon"
+  },
+  {
+    "slug": "bluetooth-dominoes",
+    "name": "Bluetooth Dominoes",
+    "category": "games",
+    "description": "Match the dots. Make your move.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-dominoes/icon.webp"
+  },
+  {
+    "slug": "bluetooth-mancala",
+    "name": "Bluetooth Mancala",
+    "category": "games",
+    "description": "A handful of stones. A clever next move.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-mancala/icon.webp"
+  },
+  {
+    "slug": "bluetooth-chinese-checkers",
+    "name": "Chinese Checkers: Bluetooth",
+    "category": "games",
+    "description": "Little hops. A big adventure.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-chinese-checkers/icon.webp"
+  },
+  {
+    "slug": "bluetooth-backgammon",
+    "name": "Bluetooth Backgammon",
+    "category": "games",
+    "description": "Roll, race, and bring them home.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-backgammon/icon.webp"
+  },
+  {
+    "slug": "bluetooth-ludo",
+    "name": "Bluetooth Ludo",
+    "category": "games",
+    "description": "Roll a six. Race your friend home.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/bluetooth-ludo/icon.webp"
   }
 ]

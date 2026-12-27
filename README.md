@@ -257,3 +257,11 @@ Coming soon, 18-hole mini golf with offline Bluetooth, solo and pass-and-play. E
 `/geoscroll/privacy/` is the dedicated policy for `com.tripperdeelabs.geoscroll`, 0.7.0/code23. Its maintained standalone source is `geoscroll/privacy/index.html`, prepared from the app handoff's policy using the current studio layout. Catalog generation preserves this page and discovers its canonical route for the sitemap. The policy describes local learning records, parent controls, offline text-to-speech, optional external sharing/support, disabled checkout, and retention/deletion. The app privacy directory links to it. This page has no analytics loader. Product/support drafts and app binaries are not published by this change.
 
 Owner workflow correction: required app privacy pages are created or updated, published on this existing site, and verified during new-app builds and Play Store preparation. Preserve explicit task restrictions and unrelated website drafts. This standing instruction does not authorize Play uploads or production releases.
+
+## Five tabletop games — December 26, 2026
+
+Owner-authorized product, privacy and support pages for Bluetooth Dominoes, Bluetooth Mancala, Chinese Checkers: Bluetooth, Bluetooth Backgammon and Bluetooth Ludo. Maintained renderer: `scripts/tabletop_classics_pages.py`, called by the catalog builder. Studio directory, policy directory and sitemap include all five. Every game is marked coming soon; there are no Play download links or app binaries on the website.
+
+Each 0.1.0/code1 setup candidate has solo, same-phone and two-player Bluetooth modes. Ads and checkout remain disabled, with planned free play and US $0.49 once Remove Ads. Privacy pages distinguish current local features from future provider processing and contain no analytics loader. Product/support pages keep the existing website analytics behavior. Original promotional art and actual native Android release screenshots are documented in each `assets/apps/bluetooth-<game>/provenance.json`. Physical Bluetooth and Play-installed commerce acceptance remain pending.
+
+For a scoped rebuild, run `python3 scripts/tabletop_classics_pages.py`. The full studio build refreshes the homepage. Publication verification and exact candidate hashes are retained in the Android handoffs rather than published as downloads.

@@ -1,0 +1,24 @@
+{
+  "package": "com.tripperdeelabs.bluetoothludo",
+  "version": "0.1.0/code1",
+  "screenshots": [
+    {
+      "file": "phone-game.png",
+      "source": "phone-02-game.png",
+      "apk_sha256": "9659d6dbd8c2d243fd157d013b2c375b7d677938fbad4cd09bbdc6d8dd78b9c3",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "dc772665ddd7d51bd79e6421299fb94f0141a39fa6f063525030247dd4f08bb4",
+      "scaled": false
+    },
+    {
+      "file": "tablet-game.png",
+      "source": "tablet-7-game.png",
+      "apk_sha256": "9659d6dbd8c2d243fd157d013b2c375b7d677938fbad4cd09bbdc6d8dd78b9c3",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "df5f3f622bcc87485856ddd068292a778070581eb9e4c63cc8a6800ac436b311",
+      "scaled": false
+    }
+  ],
+  "artwork": "Original AI-generated app icon and promotional feature illustration; not screenshots. Maintained originals in android-tabletop-classics/apps/ludo/art.",
+  "status": "Coming soon; no public Play offer; physical Bluetooth and Play commerce acceptance pending."
+}

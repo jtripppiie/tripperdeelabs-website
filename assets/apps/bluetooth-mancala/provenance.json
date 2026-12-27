@@ -1,0 +1,24 @@
+{
+  "package": "com.tripperdeelabs.bluetoothmancala",
+  "version": "0.1.0/code1",
+  "screenshots": [
+    {
+      "file": "phone-game.png",
+      "source": "phone-02-game.png",
+      "apk_sha256": "c99110d8805fafa7e4b421fc20395c7c689940801f1ae2c214074df90c4bdc92",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "b22f81413fc7fcc7280bcddf776218a161eef616ba0d56589bf34bcfdcc2cc88",
+      "scaled": false
+    },
+    {
+      "file": "tablet-game.png",
+      "source": "tablet-7-game.png",
+      "apk_sha256": "c99110d8805fafa7e4b421fc20395c7c689940801f1ae2c214074df90c4bdc92",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "a298ba125f4534784280224ee4c8ec578bdf460d008d6c9ffd6f9711196ed511",
+      "scaled": false
+    }
+  ],
+  "artwork": "Original AI-generated app icon and promotional feature illustration; not screenshots. Maintained originals in android-tabletop-classics/apps/mancala/art.",
+  "status": "Coming soon; no public Play offer; physical Bluetooth and Play commerce acceptance pending."
+}

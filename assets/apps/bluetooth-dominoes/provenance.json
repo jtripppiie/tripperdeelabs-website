@@ -1,0 +1,24 @@
+{
+  "package": "com.tripperdeelabs.bluetoothdominoes",
+  "version": "0.1.0/code1",
+  "screenshots": [
+    {
+      "file": "phone-game.png",
+      "source": "phone-02-game.png",
+      "apk_sha256": "3ed5154f1cc026c9921315645ca736dd8645969c0d113f7ab0c8e3cf651fe4d0",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "b5bbaeb1c95326c6e5b7aeadaa13b5751ce42897bcbdc012b97f9f75a4c24d9f",
+      "scaled": false
+    },
+    {
+      "file": "tablet-game.png",
+      "source": "tablet-7-game.png",
+      "apk_sha256": "3ed5154f1cc026c9921315645ca736dd8645969c0d113f7ab0c8e3cf651fe4d0",
+      "capture": "native API35 signed 0.1.0/code1 setup APK on isolated emulator, actual touch input",
+      "sha256": "e2ddae777a4534eafefed98b09e7e5c793a9b7555e6d3d4897c3c18d975971f6",
+      "scaled": false
+    }
+  ],
+  "artwork": "Original AI-generated app icon and promotional feature illustration; not screenshots. Maintained originals in android-tabletop-classics/apps/dominoes/art.",
+  "status": "Coming soon; no public Play offer; physical Bluetooth and Play commerce acceptance pending."
+}

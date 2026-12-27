@@ -113,3 +113,11 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Bluetooth Chess](https://tripperdeelabs.com/bluetooth-chess/): Coming-soon Android chess game with Bluetooth, pass & play and three computer levels. [Privacy](https://tripperdeelabs.com/bluetooth-chess/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-chess/support/).
 
 - [Pocket Putt](https://tripperdeelabs.com/pocket-putt/): Coming-soon Android mini golf with 18 holes, offline Bluetooth, pass-and-play and solo. [Privacy](https://tripperdeelabs.com/pocket-putt/privacy/) · [Support](https://tripperdeelabs.com/pocket-putt/support/).
+
+## Five tabletop games in development
+
+- [Bluetooth Dominoes](https://tripperdeelabs.com/bluetooth-dominoes/): Coming-soon Android board game with solo, same-phone and two-player Bluetooth modes. [Privacy](https://tripperdeelabs.com/bluetooth-dominoes/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-dominoes/support/).
+- [Bluetooth Mancala](https://tripperdeelabs.com/bluetooth-mancala/): Coming-soon Android board game with solo, same-phone and two-player Bluetooth modes. [Privacy](https://tripperdeelabs.com/bluetooth-mancala/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-mancala/support/).
+- [Chinese Checkers: Bluetooth](https://tripperdeelabs.com/bluetooth-chinese-checkers/): Coming-soon Android board game with solo, same-phone and two-player Bluetooth modes. [Privacy](https://tripperdeelabs.com/bluetooth-chinese-checkers/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-chinese-checkers/support/).
+- [Bluetooth Backgammon](https://tripperdeelabs.com/bluetooth-backgammon/): Coming-soon Android board game with solo, same-phone and two-player Bluetooth modes. [Privacy](https://tripperdeelabs.com/bluetooth-backgammon/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-backgammon/support/).
+- [Bluetooth Ludo](https://tripperdeelabs.com/bluetooth-ludo/): Coming-soon Android board game with solo, same-phone and two-player Bluetooth modes. [Privacy](https://tripperdeelabs.com/bluetooth-ludo/privacy/) · [Support](https://tripperdeelabs.com/bluetooth-ludo/support/).

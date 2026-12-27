@@ -145,6 +145,9 @@ build_pool(page)
 from chess_pages import build as build_chess
 build_chess(page)
 
+from tabletop_classics_pages import build as build_tabletop_classics
+build_tabletop_classics()
+
 # Apply the studio presentation after every product has been generated.
 from studio_pages import build as build_studio
 build_studio()
