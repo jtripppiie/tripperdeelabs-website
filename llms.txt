@@ -125,3 +125,7 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Scopa: Bluetooth & Solo](https://tripperdeelabs.com/scopa/) — Coming-soon two-player card game. [Privacy](https://tripperdeelabs.com/scopa/privacy/) · [Support](https://tripperdeelabs.com/scopa/support/).
 
 - [Truco Paulista: Bluetooth](https://tripperdeelabs.com/truco-paulista/) — Coming-soon two-player card game. [Privacy](https://tripperdeelabs.com/truco-paulista/privacy/) · [Support](https://tripperdeelabs.com/truco-paulista/support/).
+
+- [Durak: Bluetooth & Solo](https://tripperdeelabs.com/durak/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/durak/privacy/) · [Support](https://tripperdeelabs.com/durak/support/).
+
+- [Gomoku: Bluetooth & Solo](https://tripperdeelabs.com/gomoku/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/gomoku/privacy/) · [Support](https://tripperdeelabs.com/gomoku/support/).
