@@ -1,0 +1,97 @@
+{
+  "artwork": "Original generated studio artwork; source prompts in android-world-cards/artwork/PROVENANCE.json",
+  "screenshots": [
+    {
+      "file": "screenshots/phone/phone-game.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/phone/phone-home.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/phone/phone-practice.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/tablet-10/tablet-10-game.png",
+      "dimensions": [
+        1600,
+        2560
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/tablet-10/tablet-10-home.png",
+      "dimensions": [
+        1600,
+        2560
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/tablet-7/tablet-7-game.png",
+      "dimensions": [
+        1200,
+        1920
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    },
+    {
+      "file": "screenshots/tablet-7/tablet-7-home.png",
+      "dimensions": [
+        1200,
+        1920
+      ],
+      "version": "0.1.0",
+      "versionCode": 1,
+      "source": "Native API35 emulator screenshot of signed release; display overrides for tablet sizes, not physical tablet",
+      "fixture": "Real locally dealt match; practice screen uses built-in lesson",
+      "reviewed": true,
+      "alteration": "RGB export only; no fabricated UI or framing"
+    }
+  ],
+  "release": "0.1.0 / code 1; not Play uploaded"
+}

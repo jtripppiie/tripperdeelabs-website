@@ -361,5 +361,21 @@
     "description": "Roll a six. Race your friend home.",
     "status": "Coming soon",
     "icon": "/assets/apps/bluetooth-ludo/icon.webp"
+  },
+  {
+    "slug": "scopa",
+    "name": "Scopa: Bluetooth & Solo",
+    "category": "games",
+    "description": "Small cards. Satisfying sweeps.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/scopa/icon.webp"
+  },
+  {
+    "slug": "truco-paulista",
+    "name": "Truco Paulista: Bluetooth",
+    "category": "games",
+    "description": "Three cards. One bold call.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/truco-paulista/icon.webp"
   }
 ]

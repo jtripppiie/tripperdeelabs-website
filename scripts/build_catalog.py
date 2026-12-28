@@ -147,6 +147,8 @@ build_chess(page)
 
 from tabletop_classics_pages import build as build_tabletop_classics
 build_tabletop_classics()
+from world_cards_pages import build as build_world_cards
+build_world_cards()
 
 # Apply the studio presentation after every product has been generated.
 from studio_pages import build as build_studio
