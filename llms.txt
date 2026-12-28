@@ -129,3 +129,7 @@ Use individual product pages as the source for features, compatibility, screensh
 - [Durak: Bluetooth & Solo](https://tripperdeelabs.com/durak/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/durak/privacy/) · [Support](https://tripperdeelabs.com/durak/support/).
 
 - [Gomoku: Bluetooth & Solo](https://tripperdeelabs.com/gomoku/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/gomoku/privacy/) · [Support](https://tripperdeelabs.com/gomoku/support/).
+
+- [Briscola: Bluetooth & Solo](https://tripperdeelabs.com/briscola/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/briscola/privacy/) · [Support](https://tripperdeelabs.com/briscola/support/).
+
+- [Xiangqi: Bluetooth & Solo](https://tripperdeelabs.com/xiangqi/) — Coming-soon two-player strategy game. [Privacy](https://tripperdeelabs.com/xiangqi/privacy/) · [Support](https://tripperdeelabs.com/xiangqi/support/).

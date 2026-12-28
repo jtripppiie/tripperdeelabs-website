@@ -393,5 +393,21 @@
     "description": "One stone. A new possibility.",
     "status": "Coming soon",
     "icon": "/assets/apps/gomoku/icon.webp"
+  },
+  {
+    "slug": "briscola",
+    "name": "Briscola: Bluetooth & Solo",
+    "category": "games",
+    "description": "Every card has its moment.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/briscola/icon.webp"
+  },
+  {
+    "slug": "xiangqi",
+    "name": "Xiangqi: Bluetooth & Solo",
+    "category": "games",
+    "description": "Cross the river. Command the board.",
+    "status": "Coming soon",
+    "icon": "/assets/apps/xiangqi/icon.webp"
   }
 ]

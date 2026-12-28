@@ -152,6 +152,9 @@ build_world_cards()
 from classic_tables_pages import build as build_classic_tables
 build_classic_tables()
 
+from royal_tables_pages import build as build_royal_tables
+build_royal_tables()
+
 # Apply the studio presentation after every product has been generated.
 from studio_pages import build as build_studio
 build_studio()
