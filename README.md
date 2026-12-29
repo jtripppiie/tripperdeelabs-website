@@ -272,3 +272,7 @@ December 27 update: the five 0.1.1/code2 candidates enable Google Play checkout 
 ## Scopa and Truco Paulista — December 27, 2026
 
 The two coming-soon games each have product, privacy and support routes at `/scopa/` and `/truco-paulista/`. Maintained copy is in `scripts/world_cards_pages.py`, invoked by the main catalog generator. Current native candidate: 0.1.0/code 1, English, two players, ages 13+, free gameplay, planned eligible completed-solo-match ads and US $0.99 once to remove ads. Ads and checkout are disabled; no public Play download is claimed. Physical Bluetooth and Play-installed purchase/ad verification remain pending. The pages contain real signed-release screenshots and original studio art; provenance is alongside each asset set. No binaries, account secrets or unrelated drafts are published.
+
+## Rescue Buddies first-island privacy — December 28, 2026
+
+Required policy for com.tripperdeelabs.rescuebuddies 0.1.0: ten free missions, local same-screen/solo play, no ads or analytics, inactive Billing integration, no checkout or Bluetooth. Maintained by scripts/rescue_buddies_privacy.py and the catalog build. Product/support marketing drafts are retained with the Android project, outside this publication. No Play upload or store availability is implied.

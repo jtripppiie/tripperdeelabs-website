@@ -158,3 +158,7 @@ build_royal_tables()
 # Apply the studio presentation after every product has been generated.
 from studio_pages import build as build_studio
 build_studio()
+
+# Rescue Buddies required policy; product/support drafts remain unpublished.
+from rescue_buddies_privacy import build as build_rescue_buddies_privacy
+build_rescue_buddies_privacy()
