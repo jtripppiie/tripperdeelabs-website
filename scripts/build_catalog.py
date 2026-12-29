@@ -162,3 +162,7 @@ build_studio()
 # Rescue Buddies required policy; product/support drafts remain unpublished.
 from rescue_buddies_privacy import build as build_rescue_buddies_privacy
 build_rescue_buddies_privacy()
+
+# Required Bluetooth Tic Tac Toe policy; product drafts remain unpublished.
+from bluetooth_tic_tac_toe_privacy import build as build_bluetooth_tic_tac_toe_privacy
+build_bluetooth_tic_tac_toe_privacy()
