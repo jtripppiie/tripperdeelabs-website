@@ -1,5 +1,6 @@
 from pathlib import Path
 import html,json,re
+from play_availability import apply_play_availability
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://tripperdeelabs.com"
 E=lambda s:html.escape(str(s),quote=True)
@@ -31,4 +32,5 @@ def page(path,title,desc,body,image=None,schema=None):
   body='<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">'+E(title)+'</span></nav>'+body
  tags+='<script type="application/ld+json">'+json.dumps(identity).replace('<','\\u003c')+'</script>'
  doc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+tags+'<link rel="icon" href="/assets/tripperdeelabs-logo.png" type="image/png"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/catalog.css"><link rel="stylesheet" href="/studio.css"><script defer src="/cookie-consent.js"></script></head><body class="studio-site">'+HEADER+'<main class="wrap">'+body+'</main>'+FOOTER+'</body></html>'
+ doc=apply_play_availability(path,doc)
  out=ROOT/path.strip('/')/'index.html';out.parent.mkdir(exist_ok=True,parents=True);out.write_text(doc+'\n')

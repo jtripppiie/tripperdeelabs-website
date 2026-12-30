@@ -92,7 +92,7 @@
     "name": "Alaska Gold Run",
     "category": "games",
     "description": "Run, jump and slide through snowy Alaska trails.",
-    "status": "Changes in review",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/alaska-gold-run/icon.webp"
   },
   {
@@ -170,7 +170,7 @@
     "name": "Tabletop Bingo",
     "category": "games",
     "description": "Big numbers and a familiar tabletop bingo board.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/tabletop-bingo/studio-icon.png"
   },
   {
@@ -186,7 +186,7 @@
     "name": "Neon Air Hockey",
     "category": "games",
     "description": "A neon rink for you, a friend or the computer.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/neon-air-hockey/icon.webp"
   },
   {
@@ -194,7 +194,7 @@
     "name": "Origins: Chain Reaction",
     "category": "games",
     "description": "Place blocks, clear lines and set off chain reactions.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/origins/icon.png"
   },
   {
@@ -202,7 +202,7 @@
     "name": "Untangle Trails",
     "category": "games",
     "description": "Move the pegs. Uncross the cords.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/untangle-trails/icon.png"
   },
   {
@@ -226,7 +226,7 @@
     "name": "Wonder Cascade",
     "category": "games",
     "description": "Match gems and plan a few moves ahead.",
-    "status": "In development",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/wonder-cascade/icon.webp"
   },
   {
@@ -234,7 +234,7 @@
     "name": "Moments",
     "category": "watches",
     "description": "Your photos, the time and your watch data.",
-    "status": "In development"
+    "status": "Available on Google Play"
   },
   {
     "slug": "you-rush-alaska",
@@ -271,7 +271,7 @@
     "name": "Just Remind Me",
     "category": "apps",
     "description": "Voice reminders with Clock and Calendar shortcuts.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/just-remind-me/icon.png"
   },
   {
@@ -279,7 +279,7 @@
     "name": "Tabletop Checkers",
     "category": "games",
     "description": "A wooden board, local play and Bluetooth matches.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/checkers/studio-icon.png"
   },
   {
@@ -287,7 +287,7 @@
     "name": "Fleet Battles",
     "category": "games",
     "description": "Hide your fleet. Work out where theirs is.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/fleet-battles/icon.webp"
   },
   {
@@ -295,7 +295,7 @@
     "name": "Bluetooth Pool",
     "category": "games",
     "description": "Eight-ball on green felt, solo or with a friend.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-pool/icon.png"
   },
   {
@@ -303,7 +303,7 @@
     "name": "Bluetooth Chess",
     "category": "games",
     "description": "Chess on one phone or across two nearby phones.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-chess/studio-icon.png"
   },
   {
@@ -311,7 +311,7 @@
     "name": "Fourlink",
     "category": "games",
     "description": "Four in a row, on one phone or over Bluetooth.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/fourlink/studio-icon.png"
   },
   {
@@ -320,14 +320,14 @@
     "category": "games",
     "description": "18 tabletop mini golf holes. Bluetooth, pass-and-play and solo.",
     "icon": "/assets/apps/pocket-putt/icon.png",
-    "status": "Coming soon"
+    "status": "Available on Google Play"
   },
   {
     "slug": "bluetooth-dominoes",
     "name": "Bluetooth Dominoes",
     "category": "games",
     "description": "Match the dots. Make your move.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-dominoes/icon.webp"
   },
   {
@@ -335,7 +335,7 @@
     "name": "Bluetooth Mancala",
     "category": "games",
     "description": "A handful of stones. A clever next move.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-mancala/icon.webp"
   },
   {
@@ -351,7 +351,7 @@
     "name": "Bluetooth Backgammon",
     "category": "games",
     "description": "Roll, race, and bring them home.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-backgammon/icon.webp"
   },
   {
@@ -359,7 +359,7 @@
     "name": "Bluetooth Ludo",
     "category": "games",
     "description": "Roll a six. Race your friend home.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/bluetooth-ludo/icon.webp"
   },
   {
@@ -367,7 +367,7 @@
     "name": "Scopa: Bluetooth & Solo",
     "category": "games",
     "description": "Small cards. Satisfying sweeps.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/scopa/icon.webp"
   },
   {
@@ -375,7 +375,7 @@
     "name": "Truco Paulista: Bluetooth",
     "category": "games",
     "description": "Three cards. One bold call.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/truco-paulista/icon.webp"
   },
   {
@@ -383,7 +383,7 @@
     "name": "Durak: Bluetooth & Solo",
     "category": "games",
     "description": "Meet the attack. Keep your nerve.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/durak/icon.webp"
   },
   {
@@ -391,7 +391,7 @@
     "name": "Gomoku: Bluetooth & Solo",
     "category": "games",
     "description": "One stone. A new possibility.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/gomoku/icon.webp"
   },
   {
@@ -399,7 +399,7 @@
     "name": "Briscola: Bluetooth & Solo",
     "category": "games",
     "description": "Every card has its moment.",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "icon": "/assets/apps/briscola/icon.webp"
   },
   {

@@ -5,6 +5,8 @@ from urllib.robotparser import RobotFileParser
 from bs4 import BeautifulSoup
 import json,re,xml.etree.ElementTree as ET
 from seo_content import PAGES
+from play_availability import listings, check_product
+published = listings()
 ROOT=Path(__file__).resolve().parents[1];BASE='https://tripperdeelabs.com'
 apps={a['slug']:a for a in json.loads((ROOT/'data/apps.json').read_text())}
 urls={n.text for n in ET.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
@@ -45,7 +47,11 @@ for slug in [*PAGES,'canopy-quest','you-rush-alaska']:
  software,faq=data
  assert software['@type']=='SoftwareApplication'
  assert not any(k in software for k in ['aggregateRating','review'])
- if slug in apps:
+ if slug in published:
+  assert software['offers']['price']==published[slug]['price']
+  assert software['offers']['url']==published[slug]['url']
+  assert s.select_one(f'a[href="{published[slug]["url"]}"]')
+ elif slug in apps:
   if PAGES[slug].get('price_note'):
    assert 'offers' not in software and PAGES[slug]['price_note'] in s.get_text()
   else:
@@ -98,3 +104,9 @@ assert BASE+'/clap-counter/privacy-policy/' not in urls
 assert BASE+'/clap-counter/privacy/' in urls
 for directory in ['privacy/index.html', 'privacy/apps/index.html']:
  assert '/clap-counter/privacy-policy/' not in (ROOT/directory).read_text()
+
+# Current public products include pages outside the older 16-app catalog.
+for slug, entry in published.items():
+ check_product(slug, (ROOT/slug/'index.html').read_text())
+ assert home.select_one(f'a[href="{entry["url"]}"]'), slug+' home Play link'
+print(f'PASS: {len(published)} verified product listings and homepage store links.')

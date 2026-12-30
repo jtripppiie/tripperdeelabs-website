@@ -1,0 +1,693 @@
+{
+  "fourlink": {
+    "name": "Fourlink",
+    "listing_title": "Fourlink",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.fourlink",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play Fourlink on Android with nearby Bluetooth matches, solo opponents and pass-and-play. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android · Coming soon",
+        "new": "Android · Available on Google Play"
+      },
+      {
+        "old": "Game modes work offline. Free gameplay with eligible between-round ads and an optional $0.49 one-time Remove Ads purchase (US base price; local price shown by Google Play).",
+        "new": "Game modes work offline. Eligible adults may see ads between completed rounds, with an optional one-time Remove Ads purchase. Under-18 and unknown-age players receive no ads and need no purchase. Google Play shows available local prices."
+      },
+      {
+        "old": "Screenshots captured from the Android game on an emulator. Google Play release preparation is underway; a public store link will appear here when available. Solo, shared-phone and nearby Bluetooth gameplay work offline. Ads and Google Play purchase checks require internet access.",
+        "new": "Screenshots captured from the Android game on an emulator. Solo, shared-phone and nearby Bluetooth gameplay work offline. Ads and Google Play purchase checks require internet access."
+      }
+    ]
+  },
+  "bluetooth-pool": {
+    "name": "Bluetooth Pool",
+    "listing_title": "Bluetooth Pool",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothpool",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play offline eight-ball pool with a nearby Bluetooth friend, solo practice or computer rivals. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android · Coming soon",
+        "new": "Android · Available on Google Play"
+      },
+      {
+        "old": "Actual Android emulator captures. Physical two-phone Bluetooth and live ad/purchase acceptance remain pending.",
+        "new": "Android emulator screenshots. Appearance may vary by version and device."
+      },
+      {
+        "old": "Designed for everyone, including children. Planned free release with ads between completed matches and optional US $0.49 one-time Remove Ads. No ads between racks or in practice. Google Play will show local prices. The game is not yet available on Google Play. The local build includes ads and Remove Ads; store product availability and real-device acceptance remain pending.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "bluetooth-backgammon": {
+    "name": "Bluetooth Backgammon",
+    "listing_title": "Bluetooth Backgammon",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothbackgammon",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": true,
+    "description": "Roll, race and bear off in Bluetooth Backgammon, with solo and same-phone play for two. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Two players",
+        "new": "Available on Google Play · Android · Two players"
+      },
+      {
+        "old": "The game is in development and is not yet available from this page. The planned model is free play, with ads only between completed games and an optional US $0.49 one-time Remove Ads purchase . No subscription. Version 0.1.1 enables Google Play checkout for internal testing while advertising stays off. No purchase is needed to play without ads in this version. Final local prices and product availability come from Google Play.",
+        "new": "Free to download. Google Play lists in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "bluetooth-chess": {
+    "name": "Bluetooth Chess",
+    "listing_title": "Bluetooth Chess",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothchess",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play Bluetooth Chess nearby, share one phone or practice against computer opponents on Android. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "ANDROID · COMING SOON",
+        "new": "ANDROID · AVAILABLE ON GOOGLE PLAY"
+      },
+      {
+        "old": "Free to play. Optional Remove Ads.",
+        "new": "Free to download"
+      },
+      {
+        "old": "The planned Google Play release is free, with ads only when starting another game after a completed match. A one-time Remove Ads purchase removes these ads; Google Play shows the local price before payment. All three modes are included without a purchase.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "Designed for everyone, including children. Every player receives the same child-directed, G-rated, non-personalized ad settings. Purchases and advertising need internet; chess does not.",
+        "new": "Chess gameplay works offline. Advertising and Google Play purchase checks require internet access."
+      },
+      {
+        "old": "Coming soon: the store release and purchasing service are being prepared. Bluetooth sessions require both apps to stay open and do not resume after a disconnect. Computer and pass-and-play games save locally.",
+        "new": "Bluetooth sessions require both apps to stay open and do not resume after a disconnect. Computer and pass-and-play games save locally."
+      }
+    ]
+  },
+  "bluetooth-dominoes": {
+    "name": "Bluetooth Dominoes",
+    "listing_title": "Bluetooth Dominoes",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothdominoes",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": true,
+    "description": "Play Bluetooth Dominoes with a nearby friend, a solo opponent or a shared-phone table. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Two players",
+        "new": "Available on Google Play · Android · Two players"
+      },
+      {
+        "old": "The game is in development and is not yet available from this page. The planned model is free play, with ads only between completed games and an optional US $0.49 one-time Remove Ads purchase . No subscription. Version 0.1.1 enables Google Play checkout for internal testing while advertising stays off. No purchase is needed to play without ads in this version. Final local prices and product availability come from Google Play.",
+        "new": "Free to download. Google Play lists in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "bluetooth-ludo": {
+    "name": "Bluetooth Ludo",
+    "listing_title": "Bluetooth Ludo",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothludo",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": true,
+    "description": "Race your pawns home in Bluetooth Ludo, with nearby, solo and same-phone play for two. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Two players",
+        "new": "Available on Google Play · Android · Two players"
+      },
+      {
+        "old": "The game is in development and is not yet available from this page. The planned model is free play, with ads only between completed games and an optional US $0.49 one-time Remove Ads purchase . No subscription. Version 0.1.1 enables Google Play checkout for internal testing while advertising stays off. No purchase is needed to play without ads in this version. Final local prices and product availability come from Google Play.",
+        "new": "Free to download. Google Play lists in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "bluetooth-mancala": {
+    "name": "Bluetooth Mancala",
+    "listing_title": "Bluetooth Mancala",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothmancala",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": true,
+    "description": "Play four-stone Kalah in Bluetooth Mancala, with nearby, solo and same-phone matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Two players",
+        "new": "Available on Google Play · Android · Two players"
+      },
+      {
+        "old": "The game is in development and is not yet available from this page. The planned model is free play, with ads only between completed games and an optional US $0.49 one-time Remove Ads purchase . No subscription. Version 0.1.1 enables Google Play checkout for internal testing while advertising stays off. No purchase is needed to play without ads in this version. Final local prices and product availability come from Google Play.",
+        "new": "Free to download. Google Play lists in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "briscola": {
+    "name": "Briscola",
+    "listing_title": "Briscola: Bluetooth & Solo",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.briscola",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play two-player Briscola on Android, with solo practice, shared-phone and nearby Bluetooth matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Ages 13+",
+        "new": "Available on Google Play · Android · Ages 13+"
+      },
+      {
+        "old": "Preparing for Google Play",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "This game is in development; no public download is available from this page. The planned model is free full gameplay , with ads at eligible completed solo-match breaks and an optional US $0.99 one-time Remove Ads purchase . Local pricing will come from Google Play. No subscription.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "The 0.1.0 local candidate has ads and checkout disabled. No purchase is needed to play. Bluetooth and Google Play purchases still need device testing before release.",
+        "new": ""
+      }
+    ]
+  },
+  "durak": {
+    "name": "Durak",
+    "listing_title": "Durak: Bluetooth & Solo",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.durak",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play two-player Durak on Android, with solo practice, shared-phone and nearby Bluetooth matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Ages 13+",
+        "new": "Available on Google Play · Android · Ages 13+"
+      },
+      {
+        "old": "Preparing for Google Play",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "This game is in development; no public download is available from this page. The planned model is free full gameplay , with ads at eligible completed solo-match breaks and an optional US $0.99 one-time Remove Ads purchase . Local pricing will come from Google Play. No subscription.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "The 0.1.1 local candidate has ads and checkout disabled. No purchase is needed to play. Bluetooth and Google Play purchases still need device testing before release.",
+        "new": ""
+      }
+    ]
+  },
+  "fleet-battles": {
+    "name": "Fleet Battles",
+    "listing_title": "Fleet Battles",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.fleetbattles",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Hide your fleet and hunt a nearby Bluetooth friend, or challenge solo rivals in Fleet Battles. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android · Coming soon",
+        "new": "Android · Available on Google Play"
+      },
+      {
+        "old": "Actual Android emulator captures. Physical two-phone Bluetooth and live ad/purchase testing remain pending.",
+        "new": "Android emulator screenshots. Appearance may vary by version and device."
+      },
+      {
+        "old": "Designed for everyone, including children. Planned free release with ads only between completed battles and an optional US $0.49 one-time Remove Ads purchase. Google Play will show local prices. Ads and Google Play checkout are enabled in the current release candidate. Ad delivery depends on eligibility and inventory; purchases depend on Google Play product availability. Fleet Battles is not yet available on Google Play.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      }
+    ]
+  },
+  "gomoku": {
+    "name": "Gomoku",
+    "listing_title": "Gomoku: Bluetooth & Solo",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.gomoku",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Build a winning line in Gomoku on Android, with solo, shared-phone and nearby Bluetooth matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Ages 13+",
+        "new": "Available on Google Play · Android · Ages 13+"
+      },
+      {
+        "old": "Preparing for Google Play",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "This game is in development; no public download is available from this page. The planned model is free full gameplay , with ads at eligible completed solo-match breaks and an optional US $0.99 one-time Remove Ads purchase . Local pricing will come from Google Play. No subscription.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "The 0.1.1 local candidate has ads and checkout disabled. No purchase is needed to play. Bluetooth and Google Play purchases still need device testing before release.",
+        "new": ""
+      }
+    ]
+  },
+  "just-remind-me": {
+    "name": "Just Remind Me",
+    "listing_title": "Remind Me: Voice Reminder App",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.justremindme",
+    "verified": "2026-12-30",
+    "price": "0.99",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": false,
+    "description": "Start voice reminders, alarms and calendar requests from your Android phone or home-screen widget. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "JUST REMIND ME · ANDROID · COMING SOON",
+        "new": "JUST REMIND ME · ANDROID · AVAILABLE ON GOOGLE PLAY"
+      },
+      {
+        "old": "In development. Planned US price: $0.99 upfront. No ads. No subscription. Not yet available on Google Play.",
+        "new": "Available on Google Play. Paid download with no ads, in-app purchases or subscription."
+      },
+      {
+        "old": "Actual Android development build.",
+        "new": "Screenshot captured from an Android build."
+      },
+      {
+        "old": "Useful, without another subscription.",
+        "new": "One purchase. No subscription."
+      },
+      {
+        "old": "The planned release is a one-time $0.99 US purchase, with no advertising or paid AI service. Final local prices and availability will appear on Google Play at launch.",
+        "new": "Pay once on Google Play. No ads, in-app purchases or subscription. Google Play shows the price in your currency."
+      }
+    ]
+  },
+  "moments": {
+    "name": "Moments Photo Watch Face",
+    "listing_title": "Moments Photo Watch Face",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.moments.wear",
+    "verified": "2026-12-30",
+    "price": "0.99",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": false,
+    "description": "Personalize your Wear OS 6 watch with Moments Photo Watch Face, a curved photo panel, digital time and customizable data fields. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "In development · Public Play listing unavailable",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "Moments is a photo watch face project for Wear OS 6, pairing a curved image panel with digital time and everyday data fields. It is intended for people who want a personal picture on their wrist without losing a readable time display. Public Google Play availability has not been confirmed, so the images here show a development build.",
+        "new": "Moments is a photo watch face for Wear OS 6, pairing a curved image panel with digital time and everyday data fields. Keep a personal picture on your wrist without losing a readable time display."
+      },
+      {
+        "old": "Understand the development status",
+        "new": "Availability and compatibility"
+      },
+      {
+        "old": "The current project targets Wear OS 6 or newer. Emulator captures have been used to review its layout and editor options. Personal-photo transfer with a paired phone, persistence, and physical-watch provider behavior still need real-device validation. This preview is not a promise that every watch and phone pairing has been tested. No public price or download button is shown until a release listing is available.",
+        "new": "Requires Wear OS 6 or newer. Photo selection uses a compatible paired-phone flow, and data fields depend on the watch and chosen providers. This is a paid download; check Google Play for device compatibility and local pricing."
+      },
+      {
+        "old": "Development-build screenshots; features may change before release.",
+        "new": "Emulator screenshots. Appearance may vary by version and device."
+      },
+      {
+        "old": "Moments development watch face with Soft Colors theme and sample alpine-lake photo",
+        "new": "Moments watch face with Soft Colors theme and sample alpine-lake photo"
+      },
+      {
+        "old": "Moments development watch face with Silver theme, digital time, and sample lake photo",
+        "new": "Moments watch face with Silver theme, digital time, and sample lake photo"
+      },
+      {
+        "old": "The known public listing is currently unavailable. This page describes the project and its development screenshots, not an available purchase.",
+        "new": "Yes. Moments Photo Watch Face is available on Google Play. The listing shows its current price and supported devices."
+      },
+      {
+        "old": "No separate TripperDeeLabs phone app is planned for this flow. Photo selection uses the supported watch manufacturer or Google companion software. Compatibility still needs validation before release.",
+        "new": "Photo selection uses supported watch manufacturer or Google companion software. Check your device’s supported photo-selection options and the Google Play listing for compatibility."
+      }
+    ]
+  },
+  "neon-air-hockey": {
+    "name": "Neon Air Hockey",
+    "listing_title": "Neon Air Hockey: 2 Player",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.neonairhockey",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play Neon Air Hockey on Android against the computer, on one screen with a friend or over nearby Bluetooth. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android arcade game · In development",
+        "new": "Android arcade game · Available on Google Play"
+      },
+      {
+        "old": "Coming soon. Not yet available on Google Play.",
+        "new": "Available on Google Play."
+      },
+      {
+        "old": "Actual Android development-build screenshots. Features and appearance may change before release.",
+        "new": "Screenshots captured from an Android build. Appearance may vary by version and device."
+      },
+      {
+        "old": "The development build includes Host a game and Join a game for paired phones. One phone runs the match while the other sends its mallet movements. Two-phone gameplay and connection quality are still being verified, so Bluetooth is not yet a verified release feature.",
+        "new": "Host a game or join a nearby friend on paired phones. One phone runs the match while the other sends its mallet movements. Both phones need compatible versions of the game."
+      },
+      {
+        "old": "Local gameplay works offline, with optional puck sounds and no account. Full-screen ads may appear only between completed matches, when you choose a rematch or return Home. Close the ad to continue; if none is available, play continues. Ads require internet. The planned release is free with between-match ads, with no purchases or subscriptions.",
+        "new": "Local gameplay works offline, with optional puck sounds and no account. Ads may appear after a completed match when you choose a rematch or return Home. If an ad is unavailable, play continues. Download for free, with an optional one-time Remove Ads purchase and restoration through the same Google Play account. No subscriptions. Ads and purchases require internet access."
+      }
+    ]
+  },
+  "origins": {
+    "name": "Origins: Chain Reaction",
+    "listing_title": "Origins: Block Puzzle Offline",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.shiftgrid",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": false,
+    "description": "Place blocks, clear lines and trigger energy cores in Origins: Chain Reaction for Android. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android puzzle game · Coming soon",
+        "new": "Android puzzle game · Available on Google Play"
+      },
+      {
+        "old": "In development. A public Google Play release has not been announced.",
+        "new": "Available on Google Play."
+      },
+      {
+        "old": "The Android app includes interstitial ads between completed levels and an optional permanent Remove Ads purchase. The planned launch is free to play, with a $0.99 US one-time purchase to remove ads. Local prices and purchase availability will be shown by Google Play when released. Current development builds may use demo ads.",
+        "new": "Free to download with ads between completed levels. Eligible adults can choose an optional one-time Remove Ads purchase where offered through Google Play. Google Play displays available local prices. No subscription or paid puzzle modes."
+      },
+      {
+        "old": "Actual Android development-build screenshots; final release details may change.",
+        "new": "Screenshots captured from an Android build. Appearance may vary by version and device."
+      }
+    ]
+  },
+  "pocket-putt": {
+    "name": "Pocket Putt",
+    "listing_title": "Pocket Putt: Bluetooth Golf",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.pocketputt",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play 18 tabletop mini golf holes in Pocket Putt, with solo, pass-and-play or nearby Bluetooth friends. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android mini golf · In preparation",
+        "new": "Android mini golf · Available on Google Play"
+      },
+      {
+        "old": "Promotional illustration made with AI. Gameplay screenshots are coming.",
+        "new": "Promotional illustration made with AI."
+      },
+      {
+        "old": "Pocket Putt is being prepared for Google Play. There is no public download yet. Advertising and Remove Ads purchases are still being configured.",
+        "new": "Available on Google Play. Free to download, with ads and optional in-app purchases. Google Play displays current local prices."
+      }
+    ]
+  },
+  "scopa": {
+    "name": "Scopa",
+    "listing_title": "Scopa: Bluetooth & Solo",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.scopa",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play two-player Scopa on Android, with solo practice, shared-phone and nearby Bluetooth matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Ages 13+",
+        "new": "Available on Google Play · Android · Ages 13+"
+      },
+      {
+        "old": "Preparing for Google Play",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "This game is in development; no public download is available from this page. The planned model is free full gameplay , with ads at eligible completed solo-match breaks and an optional US $0.99 one-time Remove Ads purchase . Local pricing will come from Google Play. No subscription.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "The 0.1.1 local candidate has ads and checkout disabled. No purchase is needed to play. Bluetooth and Google Play purchases still need device testing before release.",
+        "new": ""
+      }
+    ]
+  },
+  "tabletop-bingo": {
+    "name": "Tabletop Bingo",
+    "listing_title": "Tabletop Bingo: Offline Game",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bingo",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play Tabletop Bingo solo or host a nearby Bluetooth game, with large, easy-to-read numbers. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android bingo game · Coming soon",
+        "new": "Android bingo game · Available on Google Play"
+      },
+      {
+        "old": "In development. A public Google Play release has not been announced.",
+        "new": "Available on Google Play."
+      },
+      {
+        "old": "Free play includes ads between completed rounds. Remove Ads is easy to find on Home, Settings and the results screen, with a planned one-time US price of $0.99 and no subscription. Google Play shows your local checkout price. Purchases and restoration will be verified through a Play test release before launch.",
+        "new": "Free gameplay with eligible ads at completed-round breaks and an optional one-time Remove Ads purchase. Google Play shows current local prices. Purchases can be restored using the same Google Play account."
+      },
+      {
+        "old": "Actual Android 0.8.0 preview screenshots; final release details may change.",
+        "new": "Screenshots captured from Android version 0.8.0. Appearance may vary by version and device."
+      },
+      {
+        "old": "Tablet landscape preview, captured in the Android emulator.",
+        "new": "Tablet landscape screenshot captured in the Android emulator."
+      }
+    ]
+  },
+  "checkers": {
+    "name": "Tabletop Checkers",
+    "listing_title": "Tabletop Checkers",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.bluetoothcheckers",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": true,
+    "description": "Play Tabletop Checkers on Android with nearby Bluetooth matches, solo levels and pass-and-play. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android · Coming soon",
+        "new": "Android · Available on Google Play"
+      },
+      {
+        "old": "Planned free release for everyone, including children, with ads between completed games and an optional US $0.49 one-time Remove Ads purchase. Google Play will show localized prices. Ads and checkout are inactive in this preview; no store release is available from this page.",
+        "new": "Free to download. Google Play lists in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "Actual Android emulator captures. Physical two-phone Bluetooth and live purchase/ad acceptance remain pending.",
+        "new": "Android emulator screenshots. Appearance may vary by version and device."
+      }
+    ]
+  },
+  "truco-paulista": {
+    "name": "Truco Paulista",
+    "listing_title": "Truco Paulista: Bluetooth",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.trucopaulista",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Play two-player Truco Paulista on Android, with solo, shared-phone and nearby Bluetooth matches. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Coming soon · Android · Ages 13+",
+        "new": "Available on Google Play · Android · Ages 13+"
+      },
+      {
+        "old": "Preparing for Google Play",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "This game is in development; no public download is available from this page. The planned model is free full gameplay , with ads at eligible completed solo-match breaks and an optional US $0.99 one-time Remove Ads purchase . Local pricing will come from Google Play. No subscription.",
+        "new": "Free to download. Google Play lists ads and in-app purchases. Check the listing for current purchase availability and local prices."
+      },
+      {
+        "old": "The 0.1.1 local candidate has ads and checkout disabled. No purchase is needed to play. Bluetooth and Google Play purchases still need device testing before release.",
+        "new": ""
+      }
+    ]
+  },
+  "untangle-trails": {
+    "name": "Untangle Trails",
+    "listing_title": "Untangle Trails: Cord Puzzle",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.untangle",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Untangle crossing cords in 100 nautical puzzles, with free play, hints and an ivory puzzle board. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Android puzzle game · Coming soon",
+        "new": "Android puzzle game · Available on Google Play"
+      },
+      {
+        "old": "In development for Android. Not yet available on Google Play.",
+        "new": "Available on Google Play."
+      },
+      {
+        "old": "The Android build includes interstitial ads between rounds, scheduled after every two completed non-tutorial puzzles when an ad is available. Ads do not interrupt a move. An optional permanent Remove Ads purchase is planned through Google Play; checkout and regional prices will be available with the store release.",
+        "new": "Free to download. Ads may appear between completed rounds, never while you are moving pegs. An optional one-time Remove Ads purchase is available through Google Play. Purchases and advertising require internet access; Google Play displays available local prices."
+      },
+      {
+        "old": "Actual Android development-build screenshots captured on a phone. Features may change before release.",
+        "new": "Android screenshots captured on a phone. Appearance may vary by version and device."
+      }
+    ]
+  },
+  "wonder-cascade": {
+    "name": "Wonder Cascade",
+    "listing_title": "Wonder Cascade: Match 3",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.wondercascade",
+    "verified": "2026-12-30",
+    "price": "0",
+    "price_currency": "USD",
+    "contains_ads_label": true,
+    "in_app_purchases_label": true,
+    "description": "Swap gems, combine powers and plan your next move in Wonder Cascade: Match 3, with saved puzzles and relaxed play for Android. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "In development · Public Play listing unavailable",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "Wonder Cascade is a match-3 puzzle game in development for Android. Swap neighboring gems, clear gold, and use combinations of powers to reach the board’s goals. It is designed for players who enjoy thinking through a sequence of moves. The screenshots below show the development build, not a publicly released Google Play version.",
+        "new": "Wonder Cascade is a match-3 puzzle game for Android. Swap neighboring gems, clear gold, and use combinations of powers to reach the board’s goals. It is designed for players who enjoy thinking through a sequence of moves."
+      },
+      {
+        "old": "A development preview with clear limits",
+        "new": "Play at your own pace"
+      },
+      {
+        "old": "The current build includes journey levels, expert puzzles, Mind puzzles, and daily challenges. There are no countdown timers or lives; settings include separate music and sound controls and Reduced Motion. Saved progress lets you return to a puzzle. Android advertising and purchase integration is still being tested, so this page does not promise an ad-free Android release or a final price. Read the app privacy policy for the current integration details.",
+        "new": "Play journey levels, expert puzzles, Mind puzzles and daily challenges. Settings include separate music and sound controls and Reduced Motion. Saved progress lets you return to a puzzle. Free to download, with occasional ads between completed levels and a permanent Remove Ads purchase. No paid boosters, moves, lives, currency or subscriptions."
+      },
+      {
+        "old": "Development-build screenshots; features may change before release.",
+        "new": "Screenshots captured from an Android build. Appearance may vary by version and device."
+      },
+      {
+        "old": "Wonder Cascade development tutorial showing a blue-gem swap to match three",
+        "new": "Wonder Cascade tutorial showing a blue-gem swap to match three"
+      },
+      {
+        "old": "Wonder Cascade development Strategy Stop with six moves and finite gems",
+        "new": "Wonder Cascade Strategy Stop with six moves and finite gems"
+      },
+      {
+        "old": "A public Google Play listing is not currently available at the known app URL. This page is a preview; a verified download link will be added when the app is released.",
+        "new": "Yes. Wonder Cascade: Match 3 is available on Google Play. Use the store link on this page to see the current listing."
+      },
+      {
+        "old": "The current development game has no countdown timers or lives. You can pause, return to saved puzzles, and use the available sound and motion settings.",
+        "new": "There are no countdown timers or lives. You can pause, return to saved puzzles, and use the available sound and motion settings."
+      },
+      {
+        "old": "The development build includes Computer Run and solution viewing. Spectator runs keep personal records separate. Features may change before public release.",
+        "new": "These captures include Computer Run and solution viewing. Spectator runs keep personal records separate. Features may vary by version."
+      }
+    ]
+  },
+  "alaska-gold-run": {
+    "name": "Alaska Gold Run",
+    "listing_title": "Alaska Gold Run: Runner Game",
+    "url": "https://play.google.com/store/apps/details?id=com.tripperdeelabs.alaskagoldrun",
+    "verified": "2026-12-30",
+    "price": "0.99",
+    "price_currency": "USD",
+    "contains_ads_label": false,
+    "in_app_purchases_label": false,
+    "description": "Run snowy trails, railway tunnels and frozen lakes in Alaska Gold Run, a three-lane offline runner for Android. Available on Google Play.",
+    "replacements": [
+      {
+        "old": "Submitted to Google Play · Changes in review",
+        "new": "Available on Google Play"
+      },
+      {
+        "old": "Alaska Gold Run has been submitted to Google Play. Its Play Console status is “Changes in review,” last updated October 24, 2026. Review is still pending, so there is no public download available here yet. This page will link to the public listing when it becomes available. The Android package is com.tripperdeelabs.alaskagoldrun.",
+        "new": "Alaska Gold Run is available on Google Play as a paid offline game with no ads or in-app purchases. Google Play displays current local pricing. The Android package is com.tripperdeelabs.alaskagoldrun."
+      },
+      {
+        "old": "Collect gold and work through missions to earn gear and outfit choices. Daily gifts and the Lucky Pan provide in-game rewards. The submitted release is designed as a pay-once offline game without advertising or in-app purchases. At base camp, adjust swipe sensitivity, graphics, sound, and vibration to make the controls and presentation comfortable on your phone.",
+        "new": "Collect gold and work through missions to earn gear and outfit choices. Daily gifts and the Lucky Pan provide in-game rewards. Pay once for offline play without ads or in-app purchases. At base camp, adjust swipe sensitivity, graphics, sound and vibration to make the controls and presentation comfortable on your phone."
+      },
+      {
+        "old": "Gameplay does not need an account or an internet connection after installation. Progress and settings stay locally on the device; the game has no analytics or online account service. Clearing app storage or uninstalling can remove your saved progress. The screenshots below are real desktop gameplay captures from release preparation, so the final Android display may differ.",
+        "new": "Gameplay does not need an account or an internet connection after installation. Progress and settings stay locally on the device; the game has no analytics or online account service. Clearing app storage or uninstalling can remove your saved progress. The screenshots below are real desktop gameplay captures; the Android display may differ."
+      },
+      {
+        "old": "Real desktop gameplay captures from release preparation; the final Android display may differ.",
+        "new": "Real desktop gameplay captures; the Android display may differ."
+      },
+      {
+        "old": "It has been submitted to Google Play and is marked “Changes in review,” last updated October 24, 2026. A public download link will be added when the listing is available.",
+        "new": "Yes. Alaska Gold Run: Runner Game is available on Google Play. The listing shows current local pricing."
+      },
+      {
+        "old": "Yes. The submitted release is designed for offline play after installation, with progress and settings stored on your device.",
+        "new": "Yes. Gameplay works offline after installation, with progress and settings stored on your device."
+      },
+      {
+        "old": "The submitted release has no ads or in-app purchases. Gold, outfits, and gear are earned through gameplay. The intended model is a one-time purchase.",
+        "new": "Pay once on Google Play. No ads or in-app purchases. Gold, outfits and gear are earned through gameplay."
+      }
+    ]
+  }
+}
