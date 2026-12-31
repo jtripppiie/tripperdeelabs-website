@@ -276,3 +276,8 @@ The two coming-soon games each have product, privacy and support routes at `/sco
 ## Rescue Buddies four-island privacy — December 28, 2026
 
 Required policy for com.tripperdeelabs.rescuebuddies 0.2.0: forty preview missions across four islands, local same-screen/solo play, no ads or analytics, inactive Billing integration, no checkout or Bluetooth. Maintained by scripts/rescue_buddies_privacy.py and the catalog build. Product/support marketing drafts are retained with the Android project, outside this publication. No Play upload or store availability is implied.
+
+
+## Skybound: Pole Vault privacy — December 31, 2026
+
+Required policy at `/skybound-pole-vault/privacy/` for `com.tripperdeelabs.skyboundvault`. Maintained standalone source: `skybound-pole-vault/privacy/index.html`, prepared from the app’s web-copy policy. Catalog generation preserves the page and discovers its canonical URL. The current0.1.0/code1 setup APK still disables ads, consent requests and checkout; future child-directed ads and optional $0.49 ad removal are explicitly described as planned. AdMob IDs have been returned but do not activate the existing binary. No product/support marketing, app binary, account setting or Play upload is included.
