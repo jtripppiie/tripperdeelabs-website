@@ -7,7 +7,7 @@ URL = '/captain-quack-blackwater/privacy/'
 BODY = '''<style>.prose{max-width:800px;padding-bottom:40px}.prose code{overflow-wrap:anywhere}</style>
 <article class="prose"><h1>Captain Quack: Blackwater privacy policy</h1>
 <p>Effective January 1, 2027 · TripperDeeLabs</p>
-<p>This policy covers Captain Quack: Blackwater, Android package <code>com.captainquack.captain_quack_dystopian</code>, including version 1.8.2 and later versions with the same data practices. This is a separate game from Captain Quack: Cosmic Adventures.</p>
+<p>This policy covers Captain Quack: Blackwater, Android package <code>com.tripperdeelabs.captainquackblackwater</code>, including version 1.8.2 and later versions with the same data practices. This is a separate game from Captain Quack: Cosmic Adventures.</p>
 <h2>Offline gameplay and local records</h2>
 <p>Blackwater is a single-player offline adventure. It does not require an account, connect to a game server, show ads, or include analytics or in-app purchases. The game does not request location, contacts, camera, microphone, Bluetooth or shared-storage access.</p>
 <p>The app stores mission checkpoints, a previous-checkpoint backup, recovered damaged-checkpoint copies, story choices, discoveries, equipment and control/sound preferences in its private device storage. These records support continuing a mission, recovering a checkpoint and remembering your settings. The game does not send them to TripperDeeLabs. Computer Watch and Numbered Review do not overwrite your mission save.</p>
